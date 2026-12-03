@@ -22,16 +22,6 @@ Total: **23,279** lines of code across **299** files in the top 5 languages.
 | Bash | 8,586 | 868 | 946 | 10 |
 | Markdown | 0 | 2,022 | 957 | 70 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.3 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
-
 ## Source
 
 - **Upstream**: <https://github.com/ohmybash/oh-my-bash>
@@ -40,7 +30,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,787 · **Forks**: 792 · **Open issues**: 351 · **Contributors**: 139
+- **Stars**: 7,786 · **Forks**: 791 · **Open issues**: 351 · **Contributors**: 139
 
 ## Totals (cumulative)
 
@@ -50,12 +40,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 1 | 3 | 0 | 2 | 3 |
-| 90d | 2026-09-01 | 0 | 1 | 5 | 0 | 2 | 3 |
-| last180d | 2026-06-03 | 0 | 6 | 6 | 1 | 6 | 8 |
-| 360d | 2025-12-05 | 0 | 13 | 22 | 4 | 11 | 19 |
-| last720d | 2024-12-10 | 0 | 33 | 31 | 25 | 26 | 104 |
+| 30d | 2026-11-03 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-04 | 0 | 1 | 3 | 0 | 2 | 3 |
+| 90d | 2026-09-04 | 0 | 1 | 5 | 0 | 2 | 3 |
+| last180d | 2026-06-06 | 0 | 6 | 6 | 1 | 6 | 8 |
+| 360d | 2025-12-08 | 0 | 13 | 22 | 4 | 11 | 19 |
+| last720d | 2024-12-13 | 0 | 32 | 31 | 24 | 26 | 104 |
 
 ## Improve this data
 
@@ -66,4 +56,4 @@ Install metadata for oh-my-bash lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:06:58Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:30:35Z._
