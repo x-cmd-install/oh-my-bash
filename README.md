@@ -22,6 +22,16 @@ Total: **23,279** lines of code across **299** files in the top 5 languages.
 | Bash | 8,586 | 868 | 946 | 10 |
 | Markdown | 0 | 2,022 | 957 | 70 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.2 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (4/10) — 5 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 4
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/ohmybash/oh-my-bash>
@@ -40,12 +50,12 @@ Total: **23,279** lines of code across **299** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 2 | 0 | 3 | 0 |
-| last60d | 2026-10-13 | 0 | 1 | 4 | 0 | 4 | 3 |
-| 90d | 2026-09-13 | 0 | 1 | 5 | 0 | 4 | 3 |
-| last180d | 2026-06-15 | 0 | 5 | 7 | 1 | 8 | 8 |
-| 360d | 2025-12-17 | 0 | 13 | 23 | 4 | 13 | 19 |
-| last720d | 2024-12-22 | 0 | 31 | 32 | 23 | 28 | 101 |
+| 30d | 2026-11-13 | 0 | 0 | 2 | 0 | 3 | 0 |
+| last60d | 2026-10-14 | 0 | 1 | 4 | 0 | 3 | 2 |
+| 90d | 2026-09-14 | 0 | 1 | 5 | 0 | 4 | 3 |
+| last180d | 2026-06-16 | 0 | 5 | 7 | 1 | 8 | 8 |
+| 360d | 2025-12-18 | 0 | 13 | 22 | 4 | 13 | 19 |
+| last720d | 2024-12-23 | 0 | 31 | 32 | 23 | 28 | 101 |
 
 ## Improve this data
 
@@ -56,4 +66,4 @@ Install metadata for oh-my-bash lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:31:27Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:55:37Z._
