@@ -40,22 +40,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,793 · **Forks**: 791 · **Open issues**: 353 · **Contributors**: 139
+- **Stars**: 7,792 · **Forks**: 792 · **Open issues**: 354 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 216 · **Open PRs**: 52 · **Closed issues**: 237 · **Open issues**: 116 · **Commits**: 789
+- **Releases**: 0 · **Merged PRs**: 216 · **Open PRs**: 52 · **Closed issues**: 237 · **Open issues**: 117 · **Commits**: 789
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 5 | 0 | 3 | 0 |
-| 90d | 2026-09-30 | 0 | 1 | 6 | 0 | 4 | 3 |
-| last180d | 2026-07-02 | 0 | 4 | 9 | 1 | 7 | 8 |
-| 360d | 2026-01-03 | 0 | 13 | 23 | 4 | 13 | 19 |
-| last720d | 2025-01-08 | 0 | 30 | 34 | 22 | 28 | 96 |
+| 30d | 2026-11-30 | 0 | 0 | 3 | 0 | 3 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 5 | 0 | 4 | 0 |
+| 90d | 2026-10-01 | 0 | 1 | 6 | 0 | 5 | 3 |
+| last180d | 2026-07-03 | 0 | 4 | 9 | 1 | 8 | 8 |
+| 360d | 2026-01-04 | 0 | 13 | 23 | 4 | 14 | 19 |
+| last720d | 2025-01-09 | 0 | 30 | 34 | 22 | 29 | 96 |
 
 ## Improve this data
 
@@ -66,4 +66,4 @@ Install metadata for oh-my-bash lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:07Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:27:56Z._
